@@ -8,5 +8,6 @@ The application source is distributed as a release asset, not as repository hist
 ## Source release
 
 - Tag: `v0.1.0`
-- Asset: `mimic-0.1.0-source.tar.gz`
-- SHA-256: `7d44112320f8d1a4215b360bf3e7dc46cb379ca5c660098b44a3e9e9a8e77c12`
+- Asset: `mimic-0.1.0-source-b2e2fcc3.tar.gz`
+- Size: 441,667 bytes
+- SHA-256: `b2e2fcc30bebf2c7ebcf1ed06058af33a8693aab958cbcff2aee6d4858a1687a`
